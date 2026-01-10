@@ -1,2 +1,2 @@
 requests>=2.25.1
-colorama>=0.4.4
+sentry-sdk>=1.28.0
